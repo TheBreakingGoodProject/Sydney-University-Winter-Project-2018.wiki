@@ -1,0 +1,1 @@
+Hello everyone. I am a Chemistry enthusiast studying at the University of Sydney. As a member of Dr Willamson’s team, I am directing this passion to help others in gaining knowledge about what goes on in our daily life. A part from a busy academic life, I enjoy experiencing unique cuisines and running.
