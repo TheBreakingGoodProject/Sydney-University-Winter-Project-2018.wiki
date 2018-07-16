@@ -1,0 +1,2 @@
+## Bio
+Hi! My name is James Wood and I'm a first-year chemistry student at the University of Sydney. I volunteered to get involved with this project over the Winter Break to help out with Alice's science outreach projects and make research more accessible to students and non-scientists.
